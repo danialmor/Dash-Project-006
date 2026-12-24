@@ -1,0 +1,29 @@
+{
+  "name": "Dash Project 006",
+  "short_name": "Dash 006",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f0f4f8",
+  "background_color": "#f0f4f8",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "branding/icon-192.png?brand=11-v1",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "branding/icon-512.png?brand=11-v1",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "branding/icon-512.png?brand=11-v1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
